@@ -1,0 +1,11 @@
+servlet\LogoutServlet.class
+servlet\MovimientosServlet.class
+servlet\VentaServlet.class
+servlet\InventarioServlet.class
+servlet\PagoServlet.class
+servlet\CajaServlet.class
+conexion\Conexion.class
+servlet\ProductoServlet.class
+conexion\TestConexion.class
+servlet\EliminarServlet.class
+servlet\LoginServlet.class
